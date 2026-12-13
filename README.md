@@ -4,7 +4,7 @@ Aplikasi web untuk siswa SMP kelas VIII belajar bangun ruang **limas** langkah d
 dirancang dengan prinsip *Cognitive Load Theory* untuk melatih **mathematical literacy**.
 Berjalan di HP dan browser laptop, tanpa server, tanpa instalasi.
 
-**Buka aplikasi:** aplikasilimasku.vercel.app
+**Buka aplikasi:** [aplikasilimasku.vercel.app](aplikasilimasku.vercel.app)
 
 ## Fitur
 
@@ -27,7 +27,7 @@ python -m http.server 8000
 ```
 lalu buka `http://localhost:8000`.
 
-**Di HP:** buka aplikasilimasku.vercel.app — situs diterbitkan otomatis
+**Di HP:** buka [aplikasilimasku.vercel.app](aplikasilimasku.vercel.app) — situs diterbitkan otomatis
 oleh GitHub Pages dari branch `main`. Setiap `git push` akan memperbarui aplikasi dalam 1–2 menit.
 
 ## Perangkat yang Didukung
